@@ -18,6 +18,7 @@ main {
     padding: var(--espaçamento);
 }
 
+/*Menu*/
 main .menu {
     display: flex;
     flex-direction: column;
@@ -34,4 +35,14 @@ main div input {
     flex-grow: 1;
 }
 
+/*Items*/
+main .items {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;  
+}
 
+main .items  div {
+    display: flex;
+    flex-direction: column;
+}
