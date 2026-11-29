@@ -7,22 +7,29 @@
 
     <link rel="stylesheet" href="css/base.css"/>
     <link rel="stylesheet" href="css/componentes/buttons.css"/>
+    <link rel="stylesheet" href="css/componentes/card.css"/>
+    <link rel="stylesheet" href="css/componentes/forms.css"/>
+    <link rel="stylesheet" href="css/paginas/produtos.css"/>
 </head>
 <body>
     <header>
-        <button type="button" class="botao"></button>
+        <a href="/">
+            <button type="button" class="botao"></button>
+        </a>
+        <h1>Produtos</h1>
     </header>
     <main>
-        <h1>Produtos</h1>
-        <p>Gerenciar Catálogo</p>
-        <Section>
-            <button type="button">Novo Produto</button>
-            <button type="button">Categorias</button>
+        <section class="menu card">
+            <button type="button" class="botao botao--primario">Novo Produto</button>
+            <button type="button" class="botao">Categorias</button>
             <div>
-                
-                <input type="text" placeholder="Buscar produto...">
+                <input type="text" placeholder="Buscar produto..." class="input">
+                <button type="button" class="botao">Filtros</button>
             </div>
-        </Section>
+        </section>
+        <section class="items">
+            <!-- ajax -->
+        </section>
     </main>
 </body>
 </html>
